@@ -34,6 +34,7 @@ When all of the squares of the ship have been hit, the player will yell “Hit a
 - Miss
 - Background music
 - Button noise
+- Score Sound
 
 **Graphical**
 - Cruiser
@@ -46,3 +47,4 @@ When all of the squares of the ship have been hit, the player will yell “Hit a
 - Menu 
 - Splash Screen
 - Buttons
+- Score
