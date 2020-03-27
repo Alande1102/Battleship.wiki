@@ -22,6 +22,7 @@ This is the first screen the user will see when opening the game. To navigate pa
 - Miss
 - Background music
 - Button noise
+
 **Graphical**
 - Cruiser
 - Aircraft Carrier
