@@ -5,7 +5,8 @@ _Alex Anderson, James Young, Madhav Shenoy, Oscar Grimes_
 Overview of the gameplay:
   
 
-Game screens and flow 
+Game screens and flow :
+
 
 User Interface 
 
