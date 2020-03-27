@@ -22,7 +22,7 @@ The Menu for the game will resemble this. The user will have the option of playi
 ![Game Options](https://img.itch.zone/aW1hZ2UvMjQ2NzY2LzExNzg5ODkucG5n/original/gcx6AG.png)
 If the user accesses the options screen, this will be displayed. The user can change different volume levels and also change certain graphical options too. The 'Apply Changes' button will apply the changes and the 'Close Options Menu' button will return them to the Game Menu screen.
 
-**In Game**
+**In Game** <br>
 ![InGame](https://thetripclip.files.wordpress.com/2016/03/battleship-8.png?w=196&h=300)
 When the user navigates to the game itself, they will see a screen resembling this. There will be an extra piece in our game however, called 'Destroyer', which occupies 2 spaces.
 
