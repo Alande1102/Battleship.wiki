@@ -3,7 +3,7 @@
 This game requires two people, to play the game. The main objective of the game is to sink the all the ships of the opponent. Each player will have 5 ships somewhere on their board. When you start the game, each player places ships on the bottom grid.
 
 The ships can only be placed vertically or horizontally. Diagonal placement of the ship is not allowed. Once the guesses begin, the players are not allowed to move their ships. The 5 ships are; 
-*       - Carrier (occupies 5 spaces)
+* 	- Carrier (occupies 5 spaces)
 * 	- Battleship (occupies 4 spaces)
 * 	- Cruiser (occupies 3 spaces)
 * 	- Submarine (occupies 3 spaces)
