@@ -5,7 +5,7 @@ _Alex Anderson, James Young, Madhav Shenoy, Oscar Grimes_
 ## Overview of the gameplay:
 Battleship is a strategy game for two players based on a gridded map. Players place their ships on their own grid without the other players knowledge. Turns alternate, in which each player guesses a square on the grid to ‘shoot’ at the other players ships. If the square a player guesses is the same as one of the other players ships the shot ‘hits’. Once each square the ship is on is ‘hit’ the ship is destroyed. The game ends when one player has destroyed the other players entire fleet of ships.
 
-This game is primarily aimed at younger audiences but can be played by anyone and as specified primarily ages 7 and up. The games story is about two fleets and which one can defeat the other one first. The primary platform for this game was a in person board game but has been adapted digitally to be played on other digital platforms. For this project we will be focusing on a computer version of the game. The visual style involves a battle and war theme and the audio also reflects such an atmosphere.
+This game is primarily aimed at younger audiences but can be played by anyone and as specified primarily ages 7 and up. The games story is about two fleets and which one can defeat the other one first. The primary platform for this game was a in person board game but has been adapted digitally to be played on other digital platforms. For this project we will be focusing on a computer version of the game. The visual style involves a battle and war theme and the audio also reflects such atmosphere.
 
 
 ## Game screens and flow:
@@ -13,6 +13,9 @@ This game is primarily aimed at younger audiences but can be played by anyone an
 [Intro Screen](https://cdna.artstation.com/p/assets/images/images/015/507/696/large/charlie-managhan-splashscreen.jpg?1548620013)  
 ![Intro Splash](https://cdna.artstation.com/p/assets/images/images/015/507/696/large/charlie-managhan-splashscreen.jpg?1548620013)
 This is the first screen the user will see when opening the game. To navigate past this screen the user can click anywhere on the screen.
+
+![BattleShip Menu](https://camo.githubusercontent.com/4d9db5073020b0c98ae2b61f6be87b63f5aeaeda/68747470733a2f2f64726976652e676f6f676c652e636f6d2f75633f69643d3169737973317936496c64356b6c463149376a5273733548446b70356d506b7855)
+The Menu for the game will resemble this. The user will have the option of playing a new game, checking the current highscores, or accessing the options for the game.
 
 ## User Interface:
 
