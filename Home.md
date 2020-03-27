@@ -34,7 +34,7 @@ Each player takes turns firing shots by calling out the grid coordinates, then t
 When all of the squares of the ship have been hit, the player will yell “Hit and Sunk”, and place the red peg on top of the board to indicate a sunk ship. 
 
 ## Assets:
-**Sounds**
+### **Sounds**
 - Shoot
 - Hit
 - Miss
@@ -42,7 +42,7 @@ When all of the squares of the ship have been hit, the player will yell “Hit a
 - Button noise
 - Score Sound
 
-**Graphical**
+### **Graphical**
 - Cruiser
 - Battleship
 - Aircraft Carrier
