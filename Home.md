@@ -9,8 +9,8 @@ Battleship is a strategy game for two players based on a gridded map. Players pl
 ![Intro Splash](https://cdna.artstation.com/p/assets/images/images/015/507/696/large/charlie-managhan-splashscreen.jpg?1548620013)
 ##**Game screens and flow:**
 
-##** User Interface:**
+##**User Interface:**
 
-##** Gameplay:**
+##**Gameplay:**
 
-##** Assets:**
+##**Assets:**
