@@ -28,7 +28,7 @@ When the user navigates to the game itself, they will see a screen resembling th
 
 **High Scores**
 ![High Scores](https://www.mobygames.com/images/shots/l/755356-battleship-dos-screenshot-high-score-table.png)
-The High Scores page will be presented to the user after the game is finished. It will display different statistics from the game and rank them accordingly. The user can navigate back to the main menu by clicking the mouse or pressing any button.
+<br>The High Scores page will be presented to the user after the game is finished. It will display different statistics from the game and rank them accordingly. The user can navigate back to the main menu by clicking the mouse or pressing any button.
 
 ## User Interface:
 
