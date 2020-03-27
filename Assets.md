@@ -1,5 +1,5 @@
 ## Assets:
-**Sounds**
+### **Sounds**
 - Shoot
 - Hit
 - Miss
@@ -7,7 +7,7 @@
 - Button noise
 - Score Sound
 
-**Graphical**
+### **Graphical**
 - Cruiser
 - Battleship
 - Aircraft Carrier
