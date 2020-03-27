@@ -5,9 +5,11 @@
 - Miss
 - Background music
 - Button noise
+- Score Sound
 
 **Graphical**
 - Cruiser
+- Battleship
 - Aircraft Carrier
 - Submarine
 - Destroyer
@@ -17,3 +19,4 @@
 - Menu 
 - Splash Screen
 - Buttons
+- Score
